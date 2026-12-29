@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Simplified horizontal linear cribbage board (0-121 points)
 class CribbageBoard extends StatelessWidget {

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Score Animation Widget
 /// Shows a "+X" animation that pops up and fades out

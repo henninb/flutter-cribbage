@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../models/theme_models.dart';
 
 /// Predefined themes for all seasons and holidays
